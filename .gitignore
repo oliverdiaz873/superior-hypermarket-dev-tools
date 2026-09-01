@@ -1,0 +1,10 @@
+node_modules/
+dist/
+logs/
+*.log
+.env
+.env.*
+.dev-tools-state.json
+.tmp/
+coverage/
+.DS_Store
