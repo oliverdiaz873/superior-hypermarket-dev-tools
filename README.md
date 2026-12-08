@@ -30,6 +30,14 @@ The tool orchestrates the following local development stack:
 | Angular Storefront | `4200` |
 | Dashboard | `4201` |
 
+## Ecosystem Architecture
+
+For context, the diagram below shows the production deployment architecture of the ecosystem (Vercel, Render, MongoDB Atlas and Tigris), maintained in `superior-hypermarket-infrastructure` as the single source of truth. `dev-tools` is not deployed: it only orchestrates the local development stack.
+
+![Hipermercado Superior ecosystem deployment architecture diagram](https://raw.githubusercontent.com/oliverdiaz873/superior-hypermarket-infrastructure/main/docs/architecture/deployment-architecture.svg)
+
+[Open the original diagram in the infrastructure repository](https://github.com/oliverdiaz873/superior-hypermarket-infrastructure/blob/main/docs/architecture/deployment-architecture.svg)
+
 ## Requirements
 
 - **Node.js** >= 22
